@@ -1,5 +1,5 @@
 (function () {
-  var cfg = window.ARVETOR || {};
+  var cfg = window.AVETOR || {};
 
   // WhatsApp
   if (cfg.whatsapp) {

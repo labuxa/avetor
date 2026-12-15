@@ -1,4 +1,4 @@
-# ARVETOR Automação Industrial: site
+# AVETOR Automação Industrial: site
 
 Site estático (HTML, CSS e JS puros), publicado pelo GitHub Pages a partir da branch `main`.
 
