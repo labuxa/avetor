@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 80" role="img" aria-label="Símbolo AVETOR">
-  <polygon fill="#102A43" points="0,80 23,80 44,30 66,80 87,80 124,0 101,0 76,56 55,0 34,0"/>
-  <polygon fill="#F97316" points="30,36 70,36 70,28 90,42 70,56 70,48 25,48"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 523 277" width="523" height="277" role="img" aria-label="Símbolo AVETOR"><path fill="#102A43" d="M162 0H246L306 99H230L204 57L91 263H0Z"/><path fill="#102A43" d="M238 206H313L345 256L441 50H523L416 277H276Z"/><path fill="#F97316" d="M197 126H334V99L380 151L334 203V176H170Z"/></svg>
