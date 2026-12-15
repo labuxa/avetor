@@ -130,3 +130,17 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
   .cards, .passos { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Fotos */
+.card { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.card h3, .card p { padding: 0 1.4rem; }
+.card h3 { margin-top: 1.2rem; }
+.card p { padding-bottom: 1.4rem; }
+.card__foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--linha); }
+.secao__intro { max-width: 46em; color: var(--texto-suave); }
+.galeria { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.galeria figure { margin: 0; background: #fff; border: 1px solid var(--linha); border-radius: 8px; overflow: hidden; }
+.galeria img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.galeria figcaption { padding: .7rem 1rem; font-size: .92rem; color: var(--texto-suave); }
+@media (max-width: 760px) { .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .galeria { grid-template-columns: 1fr; } }
