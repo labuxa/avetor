@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Ícone AVETOR"><circle cx="300" cy="300" r="300" fill="#102A43"/><g transform="translate(90.8 189.2) scale(0.8)"><path fill="#FFFFFF" d="M162 0H246L306 99H230L204 57L91 263H0Z"/><path fill="#FFFFFF" d="M238 206H313L345 256L441 50H523L416 277H276Z"/><path fill="#F97316" d="M197 126H334V99L380 151L334 203V176H170Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#102A43"/>
+  <g transform="translate(4.5 17.5) scale(0.105)">
+    <path fill="#FFFFFF" d="M162 0H246L306 99H230L204 57L91 263H0Z"/>
+    <path fill="#FFFFFF" d="M238 206H313L345 256L441 50H523L416 277H276Z"/>
+  </g>
+</svg>

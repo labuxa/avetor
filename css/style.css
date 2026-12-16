@@ -3,7 +3,7 @@
   --azul-2: #1B3A5A;
   --grafite: #252A31;
   --laranja: #F97316;
-  --laranja-escuro: #C2560C;
+  --laranja-escuro: #B04D0A;
   --claro: #F5F7FA;
   --linha: #D9DEE5;
   --texto: #252A31;
@@ -23,7 +23,7 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 p { margin: 0 0 1em; }
 a { color: var(--azul); }
 
-.skip { position: absolute; left: -9999px; top: 0; background: var(--laranja); color: #fff; padding: .6rem 1rem; z-index: 100; }
+.skip { position: absolute; left: -9999px; top: 0; background: var(--laranja); color: var(--azul); font-weight: 600; padding: .6rem 1rem; z-index: 100; }
 .skip:focus { left: 1rem; top: 1rem; }
 :focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; }
 
@@ -66,8 +66,8 @@ a { color: var(--azul); }
 .hero__grade { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
 .hero__texto { font-size: 1.15rem; color: #D4DCE6; max-width: 36em; }
 .hero__acoes { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 2rem; }
-.hero__simbolo { display: flex; justify-content: center; }
-.hero__simbolo img { width: min(100%, 380px); }
+.hero__foto { display: flex; justify-content: center; }
+.hero__foto img { width: min(100%, 420px); aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; box-shadow: 0 0 0 6px rgba(255,255,255,.06); }
 .selos { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; padding: 0; margin: 0; font-size: .95rem; color: #D4DCE6; }
 .selos li { display: flex; align-items: center; gap: .5rem; }
 .selos li::before { content: ""; width: 8px; height: 8px; background: var(--laranja); transform: skewX(-20deg); }
@@ -115,7 +115,7 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 @media (max-width: 960px) {
   .cards, .passos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__grade { grid-template-columns: 1fr; }
-  .hero__simbolo { display: none; }
+  .hero__foto { display: none; }
 }
 @media (max-width: 760px) {
   .menu-btn { display: flex; }
@@ -144,3 +144,17 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 .galeria figcaption { padding: .7rem 1rem; font-size: .92rem; color: var(--texto-suave); }
 @media (max-width: 760px) { .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .galeria { grid-template-columns: 1fr; } }
+
+/* Ações nos cards */
+.card__acao { margin: auto 1.4rem 1.4rem; padding-top: .2rem; color: var(--laranja-escuro); font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: .35rem; }
+.card__acao:hover { color: var(--azul); }
+.card p { padding-bottom: .6rem; }
+.rodape a { color: #fff; }
+
+/* Botão fixo de WhatsApp (celular) */
+.whats-fixo { display: none; }
+@media (max-width: 760px) {
+  .whats-fixo { position: fixed; right: 16px; bottom: 16px; z-index: 60; display: inline-flex; align-items: center; gap: .5rem; min-height: 52px; padding: 0 1.1rem 0 .9rem; border-radius: 999px; background: #178045; color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  .whats-fixo svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linejoin: round; }
+  .rodape { padding-bottom: 5.5rem; }
+}

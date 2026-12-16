@@ -1,15 +1,33 @@
 (function () {
   var cfg = window.AVETOR || {};
 
-  // WhatsApp
+  // WhatsApp: botões gerais e botões de cada serviço
   if (cfg.whatsapp) {
-    var url = "https://wa.me/" + cfg.whatsapp + "?text=" + encodeURIComponent(cfg.mensagemWhatsapp || "");
+    var base = "https://wa.me/" + cfg.whatsapp + "?text=";
     document.querySelectorAll(".js-whats").forEach(function (a) {
-      a.href = url;
+      var msg = cfg.mensagemWhatsapp || "";
+      var servico = a.getAttribute("data-servico");
+      if (servico) {
+        msg = msg.replace("gostaria de um orçamento.", "gostaria de um orçamento de " + servico + ".");
+      }
+      a.href = base + encodeURIComponent(msg);
       a.target = "_blank";
       a.rel = "noopener";
     });
   }
+
+  // Telefone visível, formatado: (31) 97314-4715
+  document.querySelectorAll(".js-tel").forEach(function (a) {
+    var n = (cfg.whatsapp || "").replace(/^55/, "");
+    if (n.length === 11) {
+      a.textContent = "WhatsApp (" + n.slice(0, 2) + ") " + n.slice(2, 7) + "-" + n.slice(7);
+      a.href = "https://wa.me/" + cfg.whatsapp;
+      a.target = "_blank";
+      a.rel = "noopener";
+    } else {
+      a.remove();
+    }
+  });
 
   // E-mail
   document.querySelectorAll(".js-email").forEach(function (a) {
@@ -23,8 +41,13 @@
 
   // CNPJ
   document.querySelectorAll(".js-cnpj").forEach(function (el) {
-    if (cfg.cnpj) el.textContent = "CNPJ " + cfg.cnpj;
-    else el.remove();
+    if (cfg.cnpj) {
+      el.textContent = "";
+      el.appendChild(document.createElement("br"));
+      el.appendChild(document.createTextNode("CNPJ " + cfg.cnpj));
+    } else {
+      el.remove();
+    }
   });
 
   // Ano
