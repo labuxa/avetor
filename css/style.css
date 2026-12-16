@@ -176,3 +176,5 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
   .pessoa__lista { text-align: left; }
   .pessoa__lista { grid-template-columns: 1fr; }
 }
+
+.hero__sub { font-family: var(--titulo); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.45rem); color: #fff; line-height: 1.3; margin: -.2rem 0 1rem; max-width: 26em; }
