@@ -3,7 +3,7 @@
 // email e cnpj: enquanto estiverem vazios, não aparecem no site.
 window.AVETOR = {
   whatsapp: "5531973144715",
-  mensagemWhatsapp: "Olá! Vim pelo site da AVETOR e gostaria de um orçamento.\n\nCidade:\nTipo de máquina:\nO que precisa ser feito:\n\n(Se puder, envie uma foto da máquina ou do painel.)",
+  mensagemWhatsapp: "Olá! Vim pelo site da AVETOR e gostaria de um orçamento.",
   email: "",
   cnpj: ""
 };

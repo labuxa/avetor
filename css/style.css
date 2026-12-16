@@ -171,6 +171,8 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 .pessoa__lista li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--laranja); transform: skewX(-20deg); }
 @media (max-width: 760px) {
   .pessoa { grid-template-columns: 1fr; gap: 1.5rem; }
-  .pessoa__foto { width: 140px; height: 140px; }
+  .pessoa { text-align: center; }
+  .pessoa__foto { width: 160px; height: 160px; justify-self: center; }
+  .pessoa__lista { text-align: left; }
   .pessoa__lista { grid-template-columns: 1fr; }
 }
