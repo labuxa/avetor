@@ -158,3 +158,19 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
   .whats-fixo svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linejoin: round; }
   .rodape { padding-bottom: 5.5rem; }
 }
+
+/* Quem atende */
+#quem-atende { background: #fff; border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+#quem-atende + #experiencia { padding-top: 5rem; }
+.pessoa { display: grid; grid-template-columns: 220px 1fr; gap: 3rem; align-items: start; }
+.pessoa__foto { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 6px var(--claro), 0 0 0 8px var(--laranja); }
+.pessoa h2 { margin-bottom: .2rem; }
+.pessoa__cargo { font-weight: 600; color: var(--texto-suave); }
+.pessoa__lista { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.5rem; }
+.pessoa__lista li { position: relative; padding-left: 1.1rem; color: var(--texto-suave); font-size: .98rem; }
+.pessoa__lista li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--laranja); transform: skewX(-20deg); }
+@media (max-width: 760px) {
+  .pessoa { grid-template-columns: 1fr; gap: 1.5rem; }
+  .pessoa__foto { width: 140px; height: 140px; }
+  .pessoa__lista { grid-template-columns: 1fr; }
+}
