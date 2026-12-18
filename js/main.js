@@ -39,6 +39,21 @@
     }
   });
 
+  // Instagram
+  document.querySelectorAll(".js-insta").forEach(function (a) {
+    if (cfg.instagram) {
+      a.href = "https://www.instagram.com/" + cfg.instagram + "/";
+      a.textContent = "@" + cfg.instagram;
+      a.target = "_blank";
+      a.rel = "noopener";
+    } else {
+      a.remove();
+    }
+  });
+  if (!cfg.instagram) {
+    document.querySelectorAll(".js-insta-rodape").forEach(function (el) { el.remove(); });
+  }
+
   // CNPJ
   document.querySelectorAll(".js-cnpj").forEach(function (el) {
     if (cfg.cnpj) {
