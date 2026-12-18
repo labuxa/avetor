@@ -4,6 +4,6 @@
 window.AVETOR = {
   whatsapp: "5531973144715",
   mensagemWhatsapp: "Olá! Vim pelo site da AVETOR e gostaria de um orçamento.",
-  email: "",
+  email: "avetor.automacao@gmail.com",
   cnpj: ""
 };
