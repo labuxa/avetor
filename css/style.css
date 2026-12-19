@@ -28,7 +28,7 @@ a { color: var(--azul); }
 :focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; }
 
 .wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
-.wrap--estreito { max-width: 820px; }
+.wrap--estreito > * { max-width: 820px; }
 
 .sobretitulo { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--laranja-escuro); margin-bottom: .6rem; }
 
@@ -182,3 +182,13 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 .pessoa--secundaria { margin-top: 3.5rem; padding-top: 3.5rem; border-top: 1px solid var(--linha); }
 .pessoa--secundaria .pessoa__foto { box-shadow: 0 0 0 6px var(--claro), 0 0 0 8px var(--azul); }
 .pessoa--campo .pessoa__foto { box-shadow: 0 0 0 6px var(--claro), 0 0 0 8px var(--laranja); }
+
+/* Texto justificado nos parágrafos longos (no celular fica alinhado à esquerda para não abrir buracos entre as palavras) */
+@media (min-width: 761px) {
+  .hero__texto, .secao__intro, .pessoa p:not(.sobretitulo):not(.pessoa__cargo), details p {
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+  }
+  .pessoa__lista li, .galeria figcaption { text-align: left; }
+}
