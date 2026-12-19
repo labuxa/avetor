@@ -181,3 +181,4 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 
 .pessoa--secundaria { margin-top: 3.5rem; padding-top: 3.5rem; border-top: 1px solid var(--linha); }
 .pessoa--secundaria .pessoa__foto { box-shadow: 0 0 0 6px var(--claro), 0 0 0 8px var(--azul); }
+.pessoa--campo .pessoa__foto { box-shadow: 0 0 0 6px var(--claro), 0 0 0 8px var(--laranja); }
