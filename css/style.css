@@ -192,3 +192,6 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
   }
   .pessoa__lista li, .galeria figcaption { text-align: left; }
 }
+
+.nota-disciplinas { margin: 1.8rem 0 0; padding: 1.1rem 1.4rem; background: #fff; border: 1px solid var(--linha); border-left: 0; border-radius: 8px; color: var(--texto-suave); max-width: none; }
+@media (min-width: 761px) { .nota-disciplinas { text-align: justify; hyphens: auto; } }
