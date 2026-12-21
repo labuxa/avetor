@@ -16,7 +16,7 @@
     });
   }
 
-  // Telefone visível, formatado: (31) 97314-4715
+  // Telefone visível, formatado: (31) 98274-2652
   document.querySelectorAll(".js-tel").forEach(function (a) {
     var n = (cfg.whatsapp || "").replace(/^55/, "");
     if (n.length === 11) {

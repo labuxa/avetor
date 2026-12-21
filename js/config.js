@@ -3,7 +3,7 @@
 // instagram: só o usuário, sem @.
 // email, instagram e cnpj: enquanto estiverem vazios, não aparecem no site.
 window.AVETOR = {
-  whatsapp: "5531973144715",
+  whatsapp: "5531982742652",
   mensagemWhatsapp: "Olá! Vim pelo site da AVETOR e gostaria de um orçamento.",
   email: "avetor.automacao@gmail.com",
   instagram: "avetor.automacao",
