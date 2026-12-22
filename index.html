@@ -63,7 +63,7 @@
           </ul>
         </div>
         <div class="hero__foto">
-          <img src="assets/fotos/painel-completo.jpg" alt="Painel elétrico completo, organizado em faixas, com disjuntores, contatores e controlador de segurança" width="900" height="1200">
+          <img src="assets/fotos/hero-painel.jpg" alt="Painel elétrico industrial montado, com fonte, disjuntores, bornes e módulos organizados em faixas" width="900" height="1200">
         </div>
       </div>
     </section>
@@ -74,19 +74,19 @@
         <h2>O que fazemos</h2>
         <div class="cards">
           <article class="card">
-            <img class="card__foto" src="assets/fotos/clp-seguranca.jpg" alt="CLP de segurança montado em painel, ao lado da fonte e dos disjuntores" width="1200" height="900" loading="lazy">
+            <img class="card__foto" src="assets/fotos/nr12-sick.jpg" alt="Relé de segurança SICK instalado em painel, com fiação organizada nas canaletas" width="493" height="493" loading="lazy">
             <h3>Adequação NR-12</h3>
             <p>Apreciação de risco, laudo de adequação e projeto de proteções, intertravamentos, cortina de luz e parada de emergência, com ART ou TRT, conforme o serviço.</p>
             <a class="card__acao js-whats" data-servico="Adequação NR-12" href="#contato">Orçar este serviço <span aria-hidden="true">→</span></a>
           </article>
           <article class="card">
-            <img class="card__foto" src="assets/fotos/painel-contatores-rede.jpg" alt="Painel com contatores, switch de rede e módulos de E/S, com canaletas organizadas" width="900" height="1200" loading="lazy">
+            <img class="card__foto" src="assets/fotos/painel-contatores.jpg" alt="Painel elétrico com fileiras de contatores identificados e fiação organizada" width="1200" height="897" loading="lazy">
             <h3>Painéis elétricos e de segurança</h3>
             <p>Montagem e adequação de painéis com relés e CLPs de segurança, botoeiras, sinalização e diagramas atualizados.</p>
             <a class="card__acao js-whats" data-servico="Painéis elétricos e de segurança" href="#contato">Orçar este serviço <span aria-hidden="true">→</span></a>
           </article>
           <article class="card">
-            <img class="card__foto" src="assets/fotos/et200sp.jpg" alt="CLP Siemens ET 200SP com módulos de entrada e saída etiquetados" width="1200" height="900" loading="lazy">
+            <img class="card__foto" src="assets/fotos/clp-ihm.jpg" alt="Módulos de CLP com fiação e tela de IHM com botões de partida e parada" width="1200" height="750" loading="lazy">
             <h3>Programação de CLP e IHM</h3>
             <p>Programação nova, alteração e diagnóstico de lógica, com simulação em bancada para reduzir o tempo de máquina parada.</p>
             <a class="card__acao js-whats" data-servico="Programação de CLP e IHM" href="#contato">Orçar este serviço <span aria-hidden="true">→</span></a>
@@ -175,9 +175,47 @@
           <figure><img src="assets/fotos/painel-completo.jpg" alt="Painel completo organizado em faixas, com disjuntores, contatores e controlador de segurança" width="900" height="1200" loading="lazy"><figcaption>Painel com controlador de segurança</figcaption></figure>
           <figure><img src="assets/fotos/s7-1200.jpg" alt="CLP Siemens S7-1200 com módulo de expansão e fiação identificada" width="1200" height="900" loading="lazy"><figcaption>CLP S7-1200 com expansão</figcaption></figure>
           <figure><img src="assets/fotos/disjuntores.jpg" alt="Fileira de disjuntores etiquetados de QF1 a QF14" width="1200" height="900" loading="lazy"><figcaption>Proteção com disjuntores etiquetados</figcaption></figure>
-          <figure><img src="assets/fotos/contatores-ka1-ka7.jpg" alt="Fileira de contatores etiquetados de KA1 a KA7" width="1200" height="900" loading="lazy"><figcaption>Contatores identificados</figcaption></figure>
-          <figure><img src="assets/fotos/contatores-inversor.jpg" alt="Contatores em fileira e inversor de frequência em painel" width="1200" height="900" loading="lazy"><figcaption>Contatores e inversor</figcaption></figure>
-          <figure><img src="assets/fotos/contatores-detalhe.jpg" alt="Detalhe de contatores etiquetados com fiação organizada" width="900" height="1200" loading="lazy"><figcaption>Detalhe da montagem</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="ia" class="secao secao--branca">
+      <div class="wrap">
+        <p class="sobretitulo">Inovação</p>
+        <h2>IA aplicada ao diagnóstico de máquinas</h2>
+        <p class="secao__intro">O assistente lê os dados do CLP e ajuda a manutenção a encontrar a causa da parada, cruzando sinais, alarmes e o histórico da máquina. A decisão continua com a sua equipe.</p>
+        <ol class="ia-fluxo" aria-label="Como funciona">
+          <li><strong>CLP</strong><span>sinais, alarmes e etapas</span></li>
+          <li><strong>OPC UA</strong><span>leitura dos dados</span></li>
+          <li class="ia-fluxo__destaque"><strong>Assistente de IA</strong><span>cruza sinais e histórico</span></li>
+          <li><strong>Manutenção</strong><span>confere e decide</span></li>
+        </ol>
+        <div class="ia-demo">
+          <div class="ia-painel">
+            <p class="ia-painel__titulo">Célula de solda, 14:32</p>
+            <dl class="ia-dados">
+              <div><dt>Modo</dt><dd>Automático</dd></div>
+              <div><dt>Estado</dt><dd class="ia-ruim">Parada</dd></div>
+              <div><dt>Etapa da sequência</dt><dd>40: fechar grampo 3</dd></div>
+              <div><dt>Comando da válvula</dt><dd class="ia-bom">Ligado</dd></div>
+              <div><dt>Pressão de ar</dt><dd class="ia-bom">6,1 bar</dd></div>
+              <div><dt>Sensor grampo 3 fechado</dt><dd class="ia-ruim">Sem sinal</dd></div>
+              <div><dt>Cortina de luz</dt><dd class="ia-bom">Livre</dd></div>
+              <div><dt>Emergência</dt><dd class="ia-bom">Normal</dd></div>
+            </dl>
+          </div>
+          <div class="ia-painel ia-chat">
+            <p class="ia-chat__pergunta">Por que a célula parou?</p>
+            <p class="ia-chat__resposta"><strong>O sensor de “grampo 3 fechado” não atuou na etapa 40.</strong></p>
+            <p>A válvula recebeu o comando e a pressão está normal. A mesma falha apareceu 3 vezes neste turno.</p>
+            <p>Verifique nesta ordem:</p>
+            <ol>
+              <li>Posição e fixação do sensor</li>
+              <li>Cabo e conector do sensor</li>
+              <li>Curso do cilindro ou peça mal posicionada</li>
+            </ol>
+            <p class="ia-chat__nota">Exemplo ilustrativo. Somente leitura: o assistente não envia comandos para a máquina.</p>
+          </div>
         </div>
       </div>
     </section>

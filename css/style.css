@@ -195,3 +195,37 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 
 .nota-disciplinas { margin: 1.8rem 0 0; padding: 1.1rem 1.4rem; background: #fff; border: 1px solid var(--linha); border-left: 0; border-radius: 8px; color: var(--texto-suave); max-width: none; }
 @media (min-width: 761px) { .nota-disciplinas { text-align: justify; hyphens: auto; } }
+
+/* IA aplicada */
+.secao--branca { background: #fff; border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+.ia-fluxo { list-style: none; padding: 0; margin: 2rem 0 1.5rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.2rem; counter-reset: none; }
+.ia-fluxo li { position: relative; border: 1px solid var(--linha); border-radius: 8px; padding: .9rem 1.1rem; background: var(--claro); }
+.ia-fluxo li strong { display: block; font-family: var(--titulo); color: var(--azul); font-size: 1.05rem; }
+.ia-fluxo li span { font-size: .9rem; color: var(--texto-suave); }
+.ia-fluxo li:not(:last-child)::after { content: "→"; position: absolute; right: -1.6rem; top: 50%; transform: translateY(-50%); color: var(--laranja-escuro); font-weight: 700; }
+.ia-fluxo__destaque { background: var(--azul) !important; border-color: var(--azul) !important; }
+.ia-fluxo__destaque strong, .ia-fluxo__destaque span { color: #fff !important; }
+.ia-demo { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.25rem; }
+.ia-painel { border: 1px solid var(--linha); border-radius: 8px; padding: 1.3rem 1.4rem; background: #fff; }
+.ia-painel__titulo { font-family: var(--titulo); font-weight: 700; color: var(--azul); margin-bottom: .6rem; }
+.ia-dados { margin: 0; }
+.ia-dados div { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--linha); font-size: .95rem; }
+.ia-dados dt { color: var(--texto-suave); }
+.ia-dados dd { margin: 0; font-weight: 600; color: var(--azul); text-align: right; }
+.ia-dados .ia-bom { color: #177245; }
+.ia-dados .ia-ruim { color: #B42318; }
+.ia-chat p { margin: 0 0 .7rem; }
+.ia-chat ol { margin: 0 0 1rem; padding-left: 1.3rem; }
+.ia-chat__pergunta { margin-left: auto !important; width: fit-content; background: var(--claro); border: 1px solid var(--linha); border-radius: 8px; padding: .5rem .9rem; color: var(--azul); }
+.ia-chat__resposta { color: var(--azul); }
+.ia-chat__nota { font-size: .85rem; color: var(--texto-suave); border-top: 1px solid var(--linha); padding-top: .7rem; margin: 0 !important; }
+@media (max-width: 960px) {
+  .ia-fluxo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ia-fluxo li:nth-child(2)::after { display: none; }
+  .ia-demo { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .ia-fluxo { grid-template-columns: 1fr; gap: 1.6rem; }
+  .ia-fluxo li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.45rem; transform: translateX(-50%); }
+  .ia-fluxo li:nth-child(2)::after { display: block; }
+}
