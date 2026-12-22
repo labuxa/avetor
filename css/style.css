@@ -229,3 +229,10 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
   .ia-fluxo li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.45rem; transform: translateX(-50%); }
   .ia-fluxo li:nth-child(2)::after { display: block; }
 }
+
+/* Tela TIA Portal */
+.destaque-tela { margin: 1.5rem 0 1.25rem; background: #fff; border: 1px solid var(--linha); border-radius: 8px; overflow: hidden; }
+.destaque-tela img { display: block; width: 100%; height: auto; }
+.destaque-tela figcaption { padding: .9rem 1.2rem; font-size: .95rem; color: var(--texto-suave); }
+.destaque-tela figcaption strong { color: var(--azul); }
+.destaque-tela figcaption a { color: var(--laranja-escuro); font-weight: 600; white-space: nowrap; }
