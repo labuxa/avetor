@@ -1,6 +1,14 @@
 (function () {
   var cfg = window.AVETOR || {};
 
+  // Google Ads: conta como conversão o clique em qualquer link do WhatsApp
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (a && typeof window.gtag === "function") {
+      window.gtag("event", "conversion", { send_to: "AW-18650478070/R_HjCOuuqdIdEPbrnr1F" });
+    }
+  });
+
   // WhatsApp: botões gerais e botões de cada serviço
   if (cfg.whatsapp) {
     var base = "https://wa.me/" + cfg.whatsapp + "?text=";
