@@ -265,3 +265,21 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 }
 .cards--destaque .card--maior .card__foto { aspect-ratio: 16 / 9; }
 @media (max-width: 960px) and (min-width: 601px) { .cards--destaque .card:last-child .card__foto { aspect-ratio: 16 / 9; } }
+
+/* Card com duas imagens alternando */
+.card__foto--alterna { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; }
+.card__foto--alterna img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.card__foto--alterna img:last-child { animation: alterna 10s infinite; }
+@keyframes alterna { 0%, 42% { opacity: 0; } 50%, 92% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Carrossel de tecnologias */
+.secao--tec { padding-top: 4rem; }
+.tec { overflow: hidden; margin-top: 2rem; --vis: 4; }
+.tec__trilho { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; }
+.tec__item { flex: 0 0 calc((100% - (var(--vis) - 1) * 1rem) / var(--vis)); background: #fff; border: 1px solid var(--linha); border-radius: 8px; padding: 1.2rem 1rem .9rem; display: flex; flex-direction: column; align-items: center; gap: .7rem; }
+.tec__item img { height: 110px; width: 100%; object-fit: contain; }
+.tec__item span { font-size: .9rem; font-weight: 600; color: var(--azul); }
+.tec__nota { font-size: .8rem; color: var(--texto-suave); margin-top: 1rem; }
+@media (max-width: 960px) { .tec { --vis: 3; } }
+@media (max-width: 600px) { .tec { --vis: 2; } .tec__item img { height: 80px; } }
+@media (prefers-reduced-motion: reduce) { .card__foto--alterna img:last-child { animation: none; } }

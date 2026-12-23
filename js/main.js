@@ -96,3 +96,24 @@
     });
   }
 })();
+
+// Carrossel de tecnologias: avança um logo a cada 2,5 s
+(function () {
+  var trilho = document.querySelector(".tec__trilho");
+  if (!trilho || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var pausado = false;
+  trilho.parentNode.addEventListener("mouseenter", function () { pausado = true; });
+  trilho.parentNode.addEventListener("mouseleave", function () { pausado = false; });
+  setInterval(function () {
+    if (pausado || document.hidden) return;
+    var item = trilho.firstElementChild;
+    var passo = item.getBoundingClientRect().width + parseFloat(getComputedStyle(trilho).gap || 0);
+    trilho.style.transition = "transform .6s ease";
+    trilho.style.transform = "translateX(-" + passo + "px)";
+    setTimeout(function () {
+      trilho.style.transition = "none";
+      trilho.appendChild(item);
+      trilho.style.transform = "none";
+    }, 650);
+  }, 2500);
+})();
