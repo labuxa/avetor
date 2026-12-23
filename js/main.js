@@ -97,23 +97,26 @@
   }
 })();
 
-// Carrossel de tecnologias: avança um item a cada 2,5 s
+// Carrossel de tecnologias: avança sozinho e também pode ser arrastado com o dedo
 (function () {
-  var trilho = document.querySelector(".tec__trilho");
-  if (!trilho || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var pausado = false;
-  trilho.parentNode.addEventListener("mouseenter", function () { pausado = true; });
-  trilho.parentNode.addEventListener("mouseleave", function () { pausado = false; });
+  var caixa = document.querySelector(".tec");
+  if (!caixa) return;
+  var parado = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var espera = 0;
+  function pausa() { espera = Date.now() + 5000; }
+  ["pointerdown", "touchstart", "wheel", "mouseenter", "focusin"].forEach(function (ev) {
+    caixa.addEventListener(ev, pausa, { passive: true });
+  });
+  caixa.addEventListener("mouseleave", function () { espera = Date.now() + 1500; });
+  if (parado) return;
   setInterval(function () {
-    if (pausado || document.hidden) return;
-    var item = trilho.firstElementChild;
-    var passo = item.getBoundingClientRect().width + parseFloat(getComputedStyle(trilho).gap || 0);
-    trilho.style.transition = "transform .6s ease";
-    trilho.style.transform = "translateX(-" + passo + "px)";
-    setTimeout(function () {
-      trilho.style.transition = "none";
-      trilho.appendChild(item);
-      trilho.style.transform = "none";
-    }, 650);
+    if (document.hidden || Date.now() < espera) return;
+    var item = caixa.querySelector(".tec__item");
+    var passo = item.getBoundingClientRect().width + 16;
+    if (caixa.scrollLeft + caixa.clientWidth >= caixa.scrollWidth - 4) {
+      caixa.scrollTo({ left: 0, behavior: "smooth" });
+    } else {
+      caixa.scrollBy({ left: passo, behavior: "smooth" });
+    }
   }, 2500);
 })();

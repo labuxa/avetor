@@ -288,3 +288,9 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 .tec__item--nome strong { display: flex; align-items: center; justify-content: center; height: 110px; font-family: var(--titulo); font-size: clamp(1.3rem, 2.4vw, 1.7rem); color: var(--azul); letter-spacing: -.01em; }
 .tec__item--nome span { font-weight: 500; color: var(--texto-suave); }
 @media (max-width: 600px) { .tec__item--nome strong { height: 80px; font-size: 1.2rem; } }
+
+/* Carrossel arrastável */
+.tec { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.tec::-webkit-scrollbar { display: none; }
+.tec__item { scroll-snap-align: start; }
+.tec__item img { padding: 0 .5rem; }
