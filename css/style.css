@@ -250,3 +250,18 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--texto-suave); }
 .rodape a { color: inherit; }
 .menu--simples { background: none !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; width: auto !important; }
 .menu--simples a { white-space: nowrap; padding: 0 !important; border: 0 !important; }
+
+/* Serviços: 2 em destaque + 3 */
+.cards--destaque { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.cards--destaque .card--maior { grid-column: span 3; }
+.cards--destaque .card--menor { grid-column: span 2; }
+@media (max-width: 960px) {
+  .cards--destaque { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards--destaque .card--maior, .cards--destaque .card--menor { grid-column: span 1; }
+  .cards--destaque .card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .cards--destaque { grid-template-columns: 1fr; }
+}
+.cards--destaque .card--maior .card__foto { aspect-ratio: 16 / 9; }
+@media (max-width: 960px) and (min-width: 601px) { .cards--destaque .card:last-child .card__foto { aspect-ratio: 16 / 9; } }
