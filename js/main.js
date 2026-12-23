@@ -97,7 +97,7 @@
   }
 })();
 
-// Carrossel de tecnologias: avança um logo a cada 2,5 s
+// Carrossel de tecnologias: avança um item a cada 2,5 s
 (function () {
   var trilho = document.querySelector(".tec__trilho");
   if (!trilho || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
